@@ -26,4 +26,8 @@ Scopes, Optional info, Summary - nothing changed.
 
 ![image](https://user-images.githubusercontent.com/6566370/97836581-abcb8200-1ced-11eb-991f-e487a0080d0d.png)
 
+6. Publish app
+
+![image](https://user-images.githubusercontent.com/6566370/111432171-bbcc8700-870d-11eb-9dc1-0534ac8cfd03.png)
+
 That's it. Add api key and client id to script source and you good to go.
